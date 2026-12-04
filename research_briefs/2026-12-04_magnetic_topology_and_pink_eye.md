@@ -1,0 +1,35 @@
+# The Forge — Magnetic Topology, Single-Proton Dynamics and Programmable Field Structures
+
+December 4, 2026 | Preliminary computational research | Independent replication pending
+
+## Model
+Idealized magnetostatic truncated icosahedral arrangement: 32 radial face assemblies (12 pentagonal, 20 hexagonal), ten circular loops per assembly, nominal assembly-center radius 0.5 m, loop diameter 0.18 m, axial spacing 0.03 m, current 3 MA per loop. These are numerical source parameters, not feasible hardware specifications. Model SHA-256 reported for the Pink Eye trajectory: 64bc795ae103474a697c4d11f2f4a7ec2fe56069c108e4bd50f116f29b154e7a.
+
+## Magnetic topology
+Numerical root refinement identified 20 distinct outer nulls along hexagonal face directions, at radii 145.892438645 mm (12 roots) and 145.892548560 mm (8 roots). Residuals range from 1.367e-15 to 1.613e-14 T; minimum pairwise separation 104.114919 mm. Coordinate families approximately comprise permutations/signs of (136.288754,52.0574595,0) mm consistent with the model orientation, and the eight sign combinations of (84.23110218,84.23110218,84.23110218) mm. Local spherical degree estimates at radii 0.1 and 0.5 mm, each with 256 and 1024 samples, returned +1 in all 80 evaluations. Visible finite-difference Jacobian records support eigenvalues near (+0.57345,-0.28673,-0.28672) T/m and positive determinant. The complete Jacobian table has not been independently reviewed.
+
+Spherical degree estimates use oriented convex-hull triangulations of Fibonacci samples and signed solid angles of normalized field vectors. Both 1000- and 4000-sample surfaces returned +11 at 50, 100, 130 and 140 mm, and +31 at 150, 160, 180, 200, 250 and 300 mm. The +20 difference matches the local null contributions but does not exclude additional cancelling pairs. The central degree is not a count of individual roots. At 0.5 mm the field approaches numerical cancellation limits; no degree accepted there. A log-log fit of sampled spherical minimum field magnitudes over 3–30 mm gave exponent 5.004619, consistent with fifth-order scaling, not proof of an exact multipole expansion.
+
+Negative results: no signed axial crossings detected along the 12 pentagonal directions in the 100–190 mm scan or the 30 oriented twofold rays in the 25–400 mm scan (0.5 mm spacing for the latter). These searches do not exclude off-axis nulls. Distinct magnetic models must not be conflated.
+
+## Pink Eye Experiment 033
+Exploratory continuation of Experiment 012, a single initially 10 eV proton in a prescribed static magnetic field, using midpoint-field Boris integration. Timestep 2.5 ps; 5,527,775 additional steps; simulated interval 20–33.8194375 microseconds; approximately six hours wall time. Continuation minimum radius 12.689119 mm, maximum 235.514483 mm, maximum relative speed drift 8.07895e-14. Three outer radial maxima were recorded at 27.3459375, 27.4018550 and 27.4570850 microseconds, at radii 235.457456, 235.514483 and 235.442460 mm respectively.
+
+Dense trajectory diagnostics over 27.2–27.6 microseconds show one parallel-velocity reversal near 27.393548 microseconds, local field about 0.968 T, and relative magnetic moment range about 0.329%. The local cyclotron period is approximately 68 ns, not equal to the 55–56 ns radial-maximum spacing. First-order guiding-center estimates retain two radial maxima separated in radius by about 1.864 micrometers, compared with the particle's 72.023 micrometer radial-maximum range.
+
+The gyroaveraged mirror acceleration estimate -(mu/m) times the field-aligned gradient of |B| was compared with the numerical derivative of parallel velocity using central spatial differences of 1, 10 and 100 micrometers and boxcar averaging windows of 34, 68, 102 and 136 ns. Reported relative RMS differences span approximately 0.208–0.479%; correlations approximately 0.783–0.835. This is internally consistent evidence of local magnetic mirroring, not independent validation. Both diagnostics use the same trajectory and field; smoothing affects the comparison. Earlier 10/5/2.5 ps comparisons showed loss of endpoint self-convergence late in the 20 microsecond source trajectory. Speed conservation alone does not establish trajectory accuracy. Smaller timestep and independent integrator comparisons remain necessary. No permanent confinement claim.
+
+## Magnetic Field Atlas 003
+Three static polarity configurations with unchanged coil geometry completed 72 seeds each (216 total seed calculations). Reported service wall time 17 min 8.337 s, peak memory 186 MB; internal runtime 1024.883 s. Atlas software reported Magpylib 6.3.0 and NumPy 2.5.5.
+
+- Original: repeating multipolar curved structures and relatively weak central field.
+- Hemisphere reversal: 16 assemblies reversed (4,6,8,10,12,14,16,18,20,22,24,26,28,30,31,32); predominantly axial central traces.
+- Balanced distributed reversal: 16 assemblies reversed (1,3,5,8,10,12,14,16,17,19,21,23,25,28,30,32); saddle-like central traces.
+
+Face numbers refer to Atlas ordering, not separately sorted null axes. Reported validation flags: zero flagged sensitivity branches and no unresolved terminations in any configuration. Visible tighter-integration comparisons have maximum differences of 60.32 micrometers (partial original records), 10.12 micrometers (hemisphere), 24.49 micrometers (distributed). Full original sensitivity records, central vector magnitudes, uniformity and termination counts still require review. Field-line traces are not particle trajectories. The actual atlas images and raw arrays are not included in this text-only release; no synthetic illustrations are presented as evidence.
+
+## Proposed research: Magnetic Gears
+The term describes visually repeating curved field-line structures, not mechanical gears or demonstrated rotation. Investigate whether continuously varied signed currents can rotate or translate selected field patterns. For fixed idealized source geometry, magnetostatic superposition gives B(r,t) = sum_i I_i(t) b_i(r), where b_i is the field per unit assembly current. Proposed virtual 32-channel controller: signed current synthesis, reproducible configurations, gradient and null tracking, current transition programming, failure tests and eventual electrical/thermal constraints. Begin with static synthesis validation. Time-dependent particle dynamics must include physically consistent induced electric fields; moving field patterns are not impermeable barriers.
+
+## Limitations and next steps
+These results are preliminary numerical observations from research logs and diagnostic outputs, not independently reproduced results. Prioritize raw artifact release and review, higher-precision central topology, field-line convergence and quantitative configuration comparisons, particle timestep refinement and independent integration, then separately approved time-dependent studies. No demonstrated plasma confinement, fusion, fuel injection, hardware feasibility or mechanical gearing. Preserve negative and inconclusive results. Constructive independent scientific review is welcome.
