@@ -27,16 +27,23 @@ Two archived endpoints and five newly integrated settings:
 
 No crossing in 20 us for any of these seven cases. All have one outer and one inner radial turn. Baseline global maximum occurs at horizon, not first outer turn.
 
-```mermaid
-xychart-beta
- title "Closest approach versus lambda (sampled settings)"
- x-axis ["0","0.10","0.25","0.50","0.75","0.90","1"]
- y-axis "Radius (mm)" 160 --> 230
- line [217.236,211.548,203.262,190.434,179.276,173.543,170.156]
-```
-Chart uses categorical sample spacing, not uniform lambda spacing.
+![Radius extrema versus lambda](../radius_extrema_vs_lambda.png)
+
+*Figure 1. Original production plot of radial extrema versus current interpolation setting.*
+
+![Actual 3D proton trajectories](../actual_3d_trajectories.png)
+
+*Figure 2. Original production plot of the seven simulated trajectories.*
+
+![Radial histories](../radius_history.png)
+
+*Figure 3. Original production plot of radius versus time.*
 
 ## Prediction versus realized trajectory
+
+![First outer turn versus lambda](../first_outer_turn_vs_lambda.png)
+
+*Figure 4. First outer turning time versus current interpolation setting.*
 Endpoint-linear interpolation was frozen before intermediate integrations. Maximum first outer-turn timing residual 0.100 ns; outer-turn radius residual 0.00565 mm. Intermediate closest approaches were 0.98–3.26 mm below the endpoint line. Leave-one-interior-point-out RMS minimum-radius error: 2.246 mm for endpoint line versus 0.218 mm for endpoint-anchored quadratic. This is interpolation, not extrapolation.
 
 |lambda|fixed-state radial Lorentz impulse change (m/s)|realized change (m/s)|
@@ -50,6 +57,10 @@ Endpoint-linear interpolation was frozen before intermediate integrations. Maxim
 |1|-652.037|-113.664|
 
 Common comparison window 6.144166–6.725371 us. Impulse here is integrated acceleration per unit mass. Realized endpoint change is about 17% of fixed-state estimate; changed particle states alter sampled force. Maximum upstream separation 2.124 mm. Largest force-budget closure residual 8.06e-5 m/s.
+
+![Radial Lorentz impulse versus lambda](../radial_Lorentz_impulse_vs_lambda.png)
+
+*Figure 5. Fixed-state and realized radial Lorentz impulse changes.*
 
 ## Earlier investigations and negative results
 RT01: 500 A/turn crossed diagnostic sphere at 11.924419 us, max radius 776.219 mm; 750 A/turn did not cross, max 356.988 mm. Uniform launch-field controls both crossed (9.622347 and 10.526874 us). Radial acceleration equals (q/m) rhat dot (v cross B) + (v²-vr²)/r. Over 0.581205 us before baseline outer turn, Lorentz and geometric contributions integrated to -9.182 and +3.095 km/s. No accepted local adiabatic mirror event in these archives.
@@ -75,6 +86,6 @@ Predictions frozen 2026-12-07T18:10:14.814959Z. Production 18:26:26–19:24:16 U
 
 ## Limitations and invitation
 Seven samples cannot certify continuous monotonicity. One initial state, one energy and one static current family cannot establish robustness, arbitrary 3D targeting, long-term retention, collective plasma confinement or hardware feasibility. Finite conductor dimensions, engineering tolerances and time-dependent fields are not modeled. Strength, direction, gradients and curvature remain coupled.
-We welcome independent assessment of the force decomposition, relevant prior literature, alternative field evaluators, and tests across launch position, energy, pitch and gyrophase. Original production plots and full reproducibility artifacts are not yet attached to this text release. No claim of novelty or experimental validation is made.
+We welcome independent assessment of the force decomposition, relevant prior literature, alternative field evaluators, and tests across launch position, energy, pitch and gyrophase. The five original production plots are embedded above. Exact current-vector files, simulation source code and other full reproducibility artifacts are not yet included in this release. No claim of novelty or experimental validation is made.
 
 Follow the physics.
