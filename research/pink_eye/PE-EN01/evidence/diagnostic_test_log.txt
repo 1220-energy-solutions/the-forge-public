@@ -1,0 +1,14 @@
+test_analytic_helix_and_observed_gyro (test_validation.Validation.test_analytic_helix_and_observed_gyro) ... ok
+test_exact_frozen_design (test_validation.Validation.test_exact_frozen_design) ... ok
+test_filament_and_energy_guard (test_validation.Validation.test_filament_and_energy_guard) ... ok
+test_mirror_candidate_requires_more_than_reversal (test_validation.Validation.test_mirror_candidate_requires_more_than_reversal) ... ok
+test_production_hold (test_validation.Validation.test_production_hold) ... ok
+test_repeated_circulation_and_near_origin_exclusion (test_validation.Validation.test_repeated_circulation_and_near_origin_exclusion) ... ok
+test_transport_through_coordinate_poles (test_validation.Validation.test_transport_through_coordinate_poles) ... ok
+test_two_crossings_and_residence (test_validation.Validation.test_two_crossings_and_residence) ... ok
+test_weak_field_and_undefined_frame (test_validation.Validation.test_weak_field_and_undefined_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.488s
+
+OK

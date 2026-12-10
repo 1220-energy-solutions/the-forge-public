@@ -1,0 +1,16 @@
+{
+  "kind": "analytic_no_configuration_integration",
+  "elapsed_s": 4.736600904958323,
+  "cpu_s": 4.714488278999999,
+  "peak_rss_kib": 684400,
+  "native_states": 640001,
+  "concurrent_resident_mock_state_rows": 1200004,
+  "gyro_candidates": 30,
+  "storage_bytes": 35307520,
+  "full_resolution": true,
+  "retained_state_rows": 640001,
+  "native_rows": 640001,
+  "event_native_rows": 630990,
+  "compact_rows": 1001,
+  "trajectory_file_bytes": 32679582
+}

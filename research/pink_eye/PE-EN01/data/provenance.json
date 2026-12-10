@@ -1,0 +1,110 @@
+{
+  "experiment_id": "PE-EN01",
+  "seed": 2026120901,
+  "rng": "NumPy PCG64",
+  "independent_validation_subset_seed": 2026120902,
+  "independent_validation_subset": [
+    "016",
+    "035",
+    "085",
+    "097",
+    "098"
+  ],
+  "dependencies": {
+    "python": "3.14.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "magpylib": "6.3.0",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "historical/bucky_corrected.py": "64bc795ae103474a697c4d11f2f4a7ec2fe56069c108e4bd50f116f29b154e7a",
+    "historical/radial_turning_005/current_vectors.csv": "2c3d3d13436a930c46eda7cb9e780821e1b5e8b6eb9688c59e3fee4bd669d50c",
+    "historical/current_scaling_001/run.py": "2cba1f970629cc70403d3d32335f7adfff5b2b59748169960e7bf4a2585a59d2",
+    "historical/radial_turning_005/runs/production_20261207T182626Z_13254ad9/results.json": "c6a20faeba2e15617f3afbf72fd927c3d9ac101c483a17e59526ff76e1496077",
+    "historical/radial_turning_004/sources.py": "a60eb7be5453a9355b903f927a8b684abee87ce8238bb86987e4d5b05a284bc6",
+    "historical/radial_turning_003/field_design.py": "f75d098a930bf546305ec89e83d9b4a7e7626b45bbdcc0b40c221d1eb7fd8cab",
+    "historical/forge_config.py": "52c44d7baab7aa1eb68e4e18e4c7b4653fbd7643c372d5b4541bc33df3a8dd1e",
+    "historical/radial_turning_005/NUMERICAL_VALIDATION.md": "e79bf99354d2c7fd68053600ed7494b5a1b57ec12364bb3f395fa71299de00e4",
+    "historical/current_scaling_002/runs/production_20261205T075527Z_8fc64828/750A_62.5ps_trajectory.csv": "1bb2f38b1c2ad432367c062a4c291965ca932929dec0678b2f8cddc119e878c7",
+    "historical/radial_turning_004_recovery/runs/replay_20261207T160351Z_eb6b6ff4/grids/baseline_250ps_comparison.npy": "fb150ca29d6c4d6dc58bd2a1be36dc0d3b7878f01da2f520513caf9b858d4c81",
+    "historical/radial_turning_004_recovery/runs/campaign_20261207T161937Z_1e4b6983/C_upstream/C_upstream__boris_62.5ps/C_upstream__boris_62.5ps_trajectory.csv": "0f8ffc022005fce96dc4811c6886ba424a6e472e67b22b43512e0bedb8a1dd85",
+    "historical/radial_turning_004_recovery/runs/campaign_20261207T161937Z_1e4b6983/C_upstream/C_upstream__boris_62.5ps/grids/baseline_250ps_comparison.npy": "159d5e20b9bfe509e0509101cafbf7c8656790018f92373486ee0c8b58d14ac4"
+  },
+  "frozen_sha256": {
+    "initial_conditions.csv": "e1c6f5ad584daf56abf549535ff2fcf8951b9941a9274cbde71c3e8ea205563e",
+    "pilot_manifest.csv": "f2db70dba041a876937e6c6dd318dbaaa0eb45ef511d78cbf9f906c17304dcb5",
+    "current_vectors.csv": "2b33c09973f5b56ef1e902867bb47398e4d1377e736677b1a103c5795bde98f9",
+    "weak_field_survey.json": "3884024d78a5b378a96ba93b520ed7a131e3a40ef970fc4622ebf193320272ec"
+  },
+  "angular_region_unit_vectors": [
+    [
+      -0.8506508114634342,
+      0.0,
+      -0.5257311070847919
+    ],
+    [
+      0.8506508114634342,
+      -0.0,
+      0.5257311070847919
+    ],
+    [
+      -0.5257311070847919,
+      -0.8506508114634342,
+      0.0
+    ],
+    [
+      -0.5257311070847919,
+      0.8506508114634342,
+      0.0
+    ],
+    [
+      -0.9341723607786949,
+      -0.35682208501879475,
+      0.0
+    ],
+    [
+      0.9341723607786949,
+      0.35682208501879475,
+      -0.0
+    ],
+    [
+      -0.35682208501879475,
+      0.0,
+      -0.9341723607786949
+    ],
+    [
+      -0.35682208501879475,
+      0.0,
+      0.9341723607786949
+    ],
+    [
+      -0.9420843180557489,
+      -0.18834162165760962,
+      -0.27749697516336364
+    ],
+    [
+      0.9420843180557489,
+      0.18834162165760962,
+      0.27749697516336364
+    ],
+    [
+      0.30474314987087436,
+      -0.5822401254642137,
+      -0.7537426940980554
+    ],
+    [
+      -0.30474314987087436,
+      0.5822401254642137,
+      0.7537426940980554
+    ]
+  ],
+  "freeze_program_sha256": {
+    "physics.py": "5a76fdada7b828705f92bfd3f055153ffe7d53eee37c547907804a0e58c86eb1",
+    "prepare.py": "0cb12f4271ea14f191de9b51b6dd0c4a3488461d0055c7ae64e3db64ab76a7ba",
+    "survey.py": "04cdf1887ad5e9bc4a2c1a915cb17f378110c463bd66ea6abdfc82817a4a5c11"
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B prepare.py",
+  "frozen_manifest_original_sha256": "40888313c56a81d8442c0d6fd4fc43f0461c8ea08c44772f32aa55b9cce1d9a4",
+  "release_scope": "Pilot rows 001\u2013010 only. Other frozen rows are represented by their original file fingerprint."
+}

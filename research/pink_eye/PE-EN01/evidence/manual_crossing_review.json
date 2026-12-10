@@ -1,0 +1,274 @@
+{
+  "experiment": "PE-EN01",
+  "run_id": "pilot_20261210T003555Z_16292480",
+  "thresholds": {
+    "time_s": 1e-08,
+    "position_m": 0.0001,
+    "residence_s": 1e-08
+  },
+  "reviewed_pairs": 10,
+  "flagged_pairs": 9,
+  "requires_more_integrations": false,
+  "pairs": [
+    {
+      "pair_id": "001",
+      "A": [],
+      "B": [],
+      "max_matched_absolute_time_difference_s": 0.0,
+      "max_matched_position_difference_m": 0.0,
+      "residence_B_minus_A_s": 0.0,
+      "material_difference": false,
+      "both_independent_references_passed": true,
+      "status": "reviewed"
+    },
+    {
+      "pair_id": "002",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 5.001369860910747e-06,
+          "position_m": [
+            0.4251287780427842,
+            6.120222685989907e-05,
+            0.2631834309642924
+          ]
+        }
+      ],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 5.007566841350097e-06,
+          "position_m": [
+            0.424656633303949,
+            0.0002749833064911757,
+            0.26394444145527407
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": 6.196980439349736e-09,
+      "max_matched_position_difference_m": 0.0009207388184508286,
+      "residence_B_minus_A_s": 6.196980439349736e-09,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "003",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 1.9976680268130827e-05,
+          "position_m": [
+            0.16858041839032312,
+            0.02126050861805309,
+            0.47024316402117455
+          ]
+        }
+      ],
+      "B": [],
+      "max_matched_absolute_time_difference_s": null,
+      "max_matched_position_difference_m": null,
+      "residence_B_minus_A_s": 2.3319731869177727e-08,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "004",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 8.83446381912596e-06,
+          "position_m": [
+            0.3282905614379342,
+            0.07302842955738056,
+            0.36998939950645704
+          ]
+        }
+      ],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 9.026719238076899e-06,
+          "position_m": [
+            0.32504434667369025,
+            0.06256189613409392,
+            0.37474282094201716
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": 1.92255418950939e-07,
+      "max_matched_position_difference_m": 0.011944925597943856,
+      "residence_B_minus_A_s": 1.92255418950939e-07,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "005",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 8.24740699035464e-06,
+          "position_m": [
+            0.278451573855004,
+            -0.27115093504241156,
+            -0.31455030033890785
+          ]
+        }
+      ],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 7.923952094089525e-06,
+          "position_m": [
+            0.2828986451207396,
+            -0.27947109123360436,
+            -0.3030911838928151
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": 3.234548962651148e-07,
+      "max_matched_position_difference_m": 0.014842937432108532,
+      "residence_B_minus_A_s": -3.234548962651114e-07,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "006",
+      "A": [],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 1.698206088835388e-05,
+          "position_m": [
+            0.14403373675196385,
+            -0.4652438207520932,
+            0.11314800011162429
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": null,
+      "max_matched_position_difference_m": null,
+      "residence_B_minus_A_s": -3.017939111646112e-06,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "007",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 1.5223006630064681e-05,
+          "position_m": [
+            0.3752263800819214,
+            0.31001799086324655,
+            0.11442905676327805
+          ]
+        }
+      ],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 1.4247972420062426e-05,
+          "position_m": [
+            0.3862647281367941,
+            0.2629209953837925,
+            0.17796659794412084
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": 9.750342100022558e-07,
+      "max_matched_position_difference_m": 0.07985606583271881,
+      "residence_B_minus_A_s": -9.750342100022542e-07,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "008",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 1.3221128314252774e-05,
+          "position_m": [
+            -0.42635820652356526,
+            0.17526453707463305,
+            -0.19365180550158428
+          ]
+        }
+      ],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 1.120695087658467e-05,
+          "position_m": [
+            -0.39091670917709553,
+            0.1395419128187099,
+            -0.27876904608124203
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": 2.0141774376681044e-06,
+      "max_matched_position_difference_m": 0.0988794734097276,
+      "residence_B_minus_A_s": -2.0141774376680993e-06,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "009",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 1.494195631168931e-05,
+          "position_m": [
+            -0.2868845865614989,
+            -0.279241259614527,
+            0.2995355620328414
+          ]
+        }
+      ],
+      "B": [
+        {
+          "kind": "outward",
+          "time_s": 1.5569898403860016e-05,
+          "position_m": [
+            -0.43212937218766584,
+            -0.18985568069720044,
+            0.16498189658170503
+          ]
+        }
+      ],
+      "max_matched_absolute_time_difference_s": 6.279420921707061e-07,
+      "max_matched_position_difference_m": 0.21723378732672577,
+      "residence_B_minus_A_s": 6.279420921707061e-07,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    },
+    {
+      "pair_id": "010",
+      "A": [
+        {
+          "kind": "outward",
+          "time_s": 1.919089036807709e-05,
+          "position_m": [
+            0.17327241163533832,
+            -0.2662895153736768,
+            -0.3860913950972311
+          ]
+        }
+      ],
+      "B": [],
+      "max_matched_absolute_time_difference_s": null,
+      "max_matched_position_difference_m": null,
+      "residence_B_minus_A_s": 8.091096319229096e-07,
+      "material_difference": true,
+      "both_independent_references_passed": true,
+      "status": "reviewed_and_independently_validated"
+    }
+  ]
+}

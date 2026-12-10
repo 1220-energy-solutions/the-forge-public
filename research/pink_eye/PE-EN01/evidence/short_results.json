@@ -1,0 +1,1337 @@
+{
+  "status": "complete",
+  "pairs": {
+    "001": {
+      "A": {
+        "boris": {
+          "passed": true,
+          "observed": {
+            "max_position_difference_m": 2.0012789970248948,
+            "max_velocity_difference_mps": 1.9999500316624672
+          }
+        },
+        "refinement_comparisons": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 6.374210482715962e-13,
+            "max_velocity_difference_mps": 3.2899818721168746e-06,
+            "radial_lorentz_fraction_difference": 3.0673819921938796e-09,
+            "radius_error_m": 5.523359547510154e-14,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.5921405094381151e-13,
+            "max_velocity_difference_mps": 8.225239559921941e-07,
+            "radial_lorentz_fraction_difference": 7.669899847199698e-10,
+            "radius_error_m": 1.176836406102666e-14,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "selected_boris_id": "001_A_boris_62.5ps",
+        "convergence_passed": true,
+        "dop_required": true,
+        "dop": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 5.321514729320298e-14,
+            "max_velocity_difference_mps": 2.741478540978408e-07,
+            "radial_lorentz_fraction_difference": 2.556177753252189e-10,
+            "radius_error_m": 5.88418203051333e-15,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 5.3199721453931816e-14,
+            "max_velocity_difference_mps": 2.7415148219042214e-07,
+            "radial_lorentz_fraction_difference": 2.556475359308135e-10,
+            "radius_error_m": 5.717648576819556e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "dop_internal_comparison": {
+          "passed": true,
+          "checks": {
+            "complete": true,
+            "position": true,
+            "velocity": true,
+            "radial_force": true,
+            "radii": true,
+            "turns": true,
+            "crossings": true,
+            "residence": true,
+            "gyro": true,
+            "weak": true,
+            "strong_nonadiabatic": true,
+            "circulation": true,
+            "clearance": true,
+            "mirrors": true
+          },
+          "max_position_difference_m": 2.7755610166941593e-16,
+          "max_velocity_difference_mps": 2.194835749397683e-11,
+          "radial_lorentz_fraction_difference": 2.8157124696921084e-13,
+          "radius_error_m": 1.6653345369377348e-16,
+          "elapsed_observation_s": 1.2e-07
+        },
+        "dop_passed": true,
+        "numerically_resolved": true
+      },
+      "B": {
+        "boris": {
+          "passed": true,
+          "observed": {
+            "max_position_difference_m": 2.0000454715030993,
+            "max_velocity_difference_mps": 2.000017672499088
+          }
+        },
+        "refinement_comparisons": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 6.092143474167063e-13,
+            "max_velocity_difference_mps": 3.4020132586023855e-06,
+            "radial_lorentz_fraction_difference": 5.087741355465943e-09,
+            "radius_error_m": 1.2656542480726785e-14,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.5229878655772693e-13,
+            "max_velocity_difference_mps": 8.50492896352503e-07,
+            "radial_lorentz_fraction_difference": 1.2719840201179997e-09,
+            "radius_error_m": 4.9960036108132044e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "selected_boris_id": "001_B_boris_62.5ps",
+        "convergence_passed": true,
+        "dop_required": true,
+        "dop": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 5.0776472212657434e-14,
+            "max_velocity_difference_mps": 2.834979515223488e-07,
+            "radial_lorentz_fraction_difference": 4.235954153342768e-10,
+            "radius_error_m": 9.43689570931383e-16,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 5.0774333139664065e-14,
+            "max_velocity_difference_mps": 2.834978825247274e-07,
+            "radial_lorentz_fraction_difference": 4.2373465006927346e-10,
+            "radius_error_m": 1.1102230246251565e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "dop_internal_comparison": {
+          "passed": true,
+          "checks": {
+            "complete": true,
+            "position": true,
+            "velocity": true,
+            "radial_force": true,
+            "radii": true,
+            "turns": true,
+            "crossings": true,
+            "residence": true,
+            "gyro": true,
+            "weak": true,
+            "strong_nonadiabatic": true,
+            "circulation": true,
+            "clearance": true,
+            "mirrors": true
+          },
+          "max_position_difference_m": 1.6655378179527454e-16,
+          "max_velocity_difference_mps": 2.913104245342138e-11,
+          "radial_lorentz_fraction_difference": 3.1328612289632264e-13,
+          "radius_error_m": 1.6653345369377348e-16,
+          "elapsed_observation_s": 1.2e-07
+        },
+        "dop_passed": true,
+        "numerically_resolved": true
+      },
+      "paired_B_minus_A": {
+        "min_radius_m": 0.0,
+        "max_radius_m": 2.5694818661659014e-08,
+        "final_radius_m": 2.5694818661659014e-08,
+        "residence_inside_s": 0.0,
+        "minimum_field_T": 1.5178830414797062e-18,
+        "weak_exposure_s": 0,
+        "nominal_gyrocycles": 9.59344301028689e-06
+      },
+      "observables": {
+        "A": {
+          "min_radius_m": 0.3,
+          "max_radius_m": 0.3000459374686609,
+          "final_radius_m": 0.3000459374686609,
+          "residence_inside_s": 1.2e-07,
+          "minimum_field_T": 0.0018009939208309398,
+          "weak_exposure_s": 0,
+          "nominal_gyrocycles": 0.0032977773944587218,
+          "boundary_status": "right_censored",
+          "first_outward_crossing": null,
+          "boundary_events": [],
+          "resolution_valid_fraction": 0.0,
+          "compound_motion_candidate": false,
+          "observed_gyro_candidates": 0,
+          "guiding_center_circulation": "inconclusive"
+        },
+        "B": {
+          "min_radius_m": 0.3,
+          "max_radius_m": 0.30004596316347953,
+          "final_radius_m": 0.30004596316347953,
+          "residence_inside_s": 1.2e-07,
+          "minimum_field_T": 0.0018009939208309413,
+          "weak_exposure_s": 0,
+          "nominal_gyrocycles": 0.0033073708374690087,
+          "boundary_status": "right_censored",
+          "first_outward_crossing": null,
+          "boundary_events": [],
+          "resolution_valid_fraction": 0.0,
+          "compound_motion_candidate": false,
+          "observed_gyro_candidates": 0,
+          "guiding_center_circulation": "inconclusive"
+        }
+      }
+    },
+    "004": {
+      "A": {
+        "boris": {
+          "passed": true,
+          "observed": {
+            "max_position_difference_m": 2.000205748978484,
+            "max_velocity_difference_mps": 1.9999983957039222
+          }
+        },
+        "refinement_comparisons": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 2.5124608455247594e-11,
+            "max_velocity_difference_mps": 3.570939554999797e-05,
+            "radial_lorentz_fraction_difference": 5.041008791510172e-09,
+            "radius_error_m": 3.2466807020625765e-12,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 6.28025639541977e-12,
+            "max_velocity_difference_mps": 8.927358814835736e-06,
+            "radial_lorentz_fraction_difference": 1.2600214813774194e-09,
+            "radius_error_m": 8.127942763280771e-13,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "selected_boris_id": "004_A_boris_62.5ps",
+        "convergence_passed": true,
+        "dop_required": true,
+        "dop": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 2.093962486936256e-12,
+            "max_velocity_difference_mps": 2.9757291828646507e-06,
+            "radial_lorentz_fraction_difference": 4.2024023870445527e-10,
+            "radius_error_m": 2.686739719592879e-13,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 2.093976006123712e-12,
+            "max_velocity_difference_mps": 2.9757397808499353e-06,
+            "radial_lorentz_fraction_difference": 4.2024288791317106e-10,
+            "radius_error_m": 2.6872948311051914e-13,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "dop_internal_comparison": {
+          "passed": true,
+          "checks": {
+            "complete": true,
+            "position": true,
+            "velocity": true,
+            "radial_force": true,
+            "radii": true,
+            "turns": true,
+            "crossings": true,
+            "residence": true,
+            "gyro": true,
+            "weak": true,
+            "strong_nonadiabatic": true,
+            "circulation": true,
+            "clearance": true,
+            "mirrors": true
+          },
+          "max_position_difference_m": 1.1527756336890508e-16,
+          "max_velocity_difference_mps": 2.2426007500940526e-11,
+          "radial_lorentz_fraction_difference": 2.2907863610948683e-14,
+          "radius_error_m": 5.551115123125783e-17,
+          "elapsed_observation_s": 1.2e-07
+        },
+        "dop_passed": true,
+        "numerically_resolved": true
+      },
+      "B": {
+        "boris": {
+          "passed": true,
+          "observed": {
+            "max_position_difference_m": 2.0001607436118065,
+            "max_velocity_difference_mps": 1.9999876466557756
+          }
+        },
+        "refinement_comparisons": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 2.6669356464435354e-11,
+            "max_velocity_difference_mps": 3.869921193977853e-05,
+            "radial_lorentz_fraction_difference": 8.038630773105398e-09,
+            "radius_error_m": 3.296085626658396e-12,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 6.666596289359698e-12,
+            "max_velocity_difference_mps": 9.67488582759667e-06,
+            "radial_lorentz_fraction_difference": 2.009764819294335e-09,
+            "radius_error_m": 8.202327705930657e-13,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "selected_boris_id": "004_B_boris_62.5ps",
+        "convergence_passed": true,
+        "dop_required": true,
+        "dop": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 2.2230740330810938e-12,
+            "max_velocity_difference_mps": 3.224878040879966e-06,
+            "radial_lorentz_fraction_difference": 6.699785469582081e-10,
+            "radius_error_m": 2.760014439218139e-13,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 2.223016988645842e-12,
+            "max_velocity_difference_mps": 3.224868053703673e-06,
+            "radial_lorentz_fraction_difference": 6.699623424118041e-10,
+            "radius_error_m": 2.757793993168889e-13,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "dop_internal_comparison": {
+          "passed": true,
+          "checks": {
+            "complete": true,
+            "position": true,
+            "velocity": true,
+            "radial_force": true,
+            "radii": true,
+            "turns": true,
+            "crossings": true,
+            "residence": true,
+            "gyro": true,
+            "weak": true,
+            "strong_nonadiabatic": true,
+            "circulation": true,
+            "clearance": true,
+            "mirrors": true
+          },
+          "max_position_difference_m": 4.537421195513984e-16,
+          "max_velocity_difference_mps": 3.0219321571778255e-11,
+          "radial_lorentz_fraction_difference": 4.2199339621641287e-14,
+          "radius_error_m": 2.220446049250313e-16,
+          "elapsed_observation_s": 1.2e-07
+        },
+        "dop_passed": true,
+        "numerically_resolved": true
+      },
+      "paired_B_minus_A": {
+        "min_radius_m": 2.4900628368129674e-06,
+        "max_radius_m": 0.0,
+        "final_radius_m": 2.4900628368129674e-06,
+        "residence_inside_s": 0.0,
+        "minimum_field_T": 0.0003851350389649129,
+        "weak_exposure_s": 0,
+        "nominal_gyrocycles": 0.0007003574361967475
+      },
+      "observables": {
+        "A": {
+          "min_radius_m": 0.39013734344760725,
+          "max_radius_m": 0.39260872311664086,
+          "final_radius_m": 0.39013734344760725,
+          "residence_inside_s": 1.2e-07,
+          "minimum_field_T": 0.011835848101597275,
+          "weak_exposure_s": 0,
+          "nominal_gyrocycles": 0.02168462784360451,
+          "boundary_status": "right_censored",
+          "first_outward_crossing": null,
+          "boundary_events": [],
+          "resolution_valid_fraction": 0.0,
+          "compound_motion_candidate": false,
+          "observed_gyro_candidates": 0,
+          "guiding_center_circulation": "inconclusive"
+        },
+        "B": {
+          "min_radius_m": 0.39013983351044407,
+          "max_radius_m": 0.39260872311664086,
+          "final_radius_m": 0.39013983351044407,
+          "residence_inside_s": 1.2e-07,
+          "minimum_field_T": 0.012220983140562188,
+          "weak_exposure_s": 0,
+          "nominal_gyrocycles": 0.022384985279801258,
+          "boundary_status": "right_censored",
+          "first_outward_crossing": null,
+          "boundary_events": [],
+          "resolution_valid_fraction": 0.0,
+          "compound_motion_candidate": false,
+          "observed_gyro_candidates": 0,
+          "guiding_center_circulation": "inconclusive"
+        }
+      }
+    },
+    "010": {
+      "A": {
+        "boris": {
+          "passed": true,
+          "observed": {
+            "max_position_difference_m": 2.007124864337152,
+            "max_velocity_difference_mps": 2.0006365041855267
+          }
+        },
+        "refinement_comparisons": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.5446663787183968e-12,
+            "max_velocity_difference_mps": 1.3582258675800049e-06,
+            "radial_lorentz_fraction_difference": 7.950996192145018e-09,
+            "radius_error_m": 2.5146551507759796e-14,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 3.842641816780516e-13,
+            "max_velocity_difference_mps": 3.3940669065250405e-07,
+            "radial_lorentz_fraction_difference": 1.9838791278273473e-09,
+            "radius_error_m": 3.552713678800501e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "selected_boris_id": "010_A_boris_62.5ps",
+        "convergence_passed": true,
+        "dop_required": true,
+        "dop": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.2994194846615063e-13,
+            "max_velocity_difference_mps": 1.1326638540015367e-07,
+            "radial_lorentz_fraction_difference": 6.646285563647033e-10,
+            "radius_error_m": 2.886579864025407e-15,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.3011468749509638e-13,
+            "max_velocity_difference_mps": 1.1326627048061531e-07,
+            "radial_lorentz_fraction_difference": 6.647122922173628e-10,
+            "radius_error_m": 2.942091015256665e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "dop_internal_comparison": {
+          "passed": true,
+          "checks": {
+            "complete": true,
+            "position": true,
+            "velocity": true,
+            "radial_force": true,
+            "radii": true,
+            "turns": true,
+            "crossings": true,
+            "residence": true,
+            "gyro": true,
+            "weak": true,
+            "strong_nonadiabatic": true,
+            "circulation": true,
+            "clearance": true,
+            "mirrors": true
+          },
+          "max_position_difference_m": 1.8463195827281384e-16,
+          "max_velocity_difference_mps": 3.905535878144999e-11,
+          "radial_lorentz_fraction_difference": 2.4882746930829296e-13,
+          "radius_error_m": 5.551115123125783e-17,
+          "elapsed_observation_s": 1.2e-07
+        },
+        "dop_passed": true,
+        "numerically_resolved": true
+      },
+      "B": {
+        "boris": {
+          "passed": true,
+          "observed": {
+            "max_position_difference_m": 1.997733972957199,
+            "max_velocity_difference_mps": 1.9997193369522102
+          }
+        },
+        "refinement_comparisons": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.6919677130123675e-12,
+            "max_velocity_difference_mps": 1.4795126316782758e-06,
+            "radial_lorentz_fraction_difference": 7.81987082501788e-09,
+            "radius_error_m": 2.8699265186560297e-14,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 4.236568396012662e-13,
+            "max_velocity_difference_mps": 3.6995012131209137e-07,
+            "radial_lorentz_fraction_difference": 1.9556624717046595e-09,
+            "radius_error_m": 7.438494264988549e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "selected_boris_id": "010_B_boris_62.5ps",
+        "convergence_passed": true,
+        "dop_required": true,
+        "dop": [
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.4041332830948625e-13,
+            "max_velocity_difference_mps": 1.232346546103803e-07,
+            "radial_lorentz_fraction_difference": 6.506115684464463e-10,
+            "radius_error_m": 1.3322676295501878e-15,
+            "elapsed_observation_s": 1.2e-07
+          },
+          {
+            "passed": true,
+            "checks": {
+              "complete": true,
+              "position": true,
+              "velocity": true,
+              "radial_force": true,
+              "radii": true,
+              "turns": true,
+              "crossings": true,
+              "residence": true,
+              "gyro": true,
+              "weak": true,
+              "strong_nonadiabatic": true,
+              "circulation": true,
+              "clearance": true,
+              "mirrors": true
+            },
+            "max_position_difference_m": 1.400904252425126e-13,
+            "max_velocity_difference_mps": 1.2325980647287837e-07,
+            "radial_lorentz_fraction_difference": 6.505429492590348e-10,
+            "radius_error_m": 1.609823385706477e-15,
+            "elapsed_observation_s": 1.2e-07
+          }
+        ],
+        "dop_internal_comparison": {
+          "passed": true,
+          "checks": {
+            "complete": true,
+            "position": true,
+            "velocity": true,
+            "radial_force": true,
+            "radii": true,
+            "turns": true,
+            "crossings": true,
+            "residence": true,
+            "gyro": true,
+            "weak": true,
+            "strong_nonadiabatic": true,
+            "circulation": true,
+            "clearance": true,
+            "mirrors": true
+          },
+          "max_position_difference_m": 4.2207643840401625e-16,
+          "max_velocity_difference_mps": 4.440719063762554e-11,
+          "radial_lorentz_fraction_difference": 2.417838385237348e-13,
+          "radius_error_m": 2.7755575615628914e-16,
+          "elapsed_observation_s": 1.2e-07
+        },
+        "dop_passed": true,
+        "numerically_resolved": true
+      },
+      "paired_B_minus_A": {
+        "min_radius_m": 3.6306289086240895e-09,
+        "max_radius_m": 0.0,
+        "final_radius_m": 3.6306289086240895e-09,
+        "residence_inside_s": 0.0,
+        "minimum_field_T": 3.0366134004496288e-05,
+        "weak_exposure_s": 0,
+        "nominal_gyrocycles": 0.00011510062231843889
+      },
+      "observables": {
+        "A": {
+          "min_radius_m": 0.33125565499750836,
+          "max_radius_m": 0.3365079739239089,
+          "final_radius_m": 0.33125565499750836,
+          "residence_inside_s": 1.2e-07,
+          "minimum_field_T": 0.002796308660132988,
+          "weak_exposure_s": 0,
+          "nominal_gyrocycles": 0.005681785762584289,
+          "boundary_status": "right_censored",
+          "first_outward_crossing": null,
+          "boundary_events": [],
+          "resolution_valid_fraction": 0.0,
+          "compound_motion_candidate": false,
+          "observed_gyro_candidates": 0,
+          "guiding_center_circulation": "inconclusive"
+        },
+        "B": {
+          "min_radius_m": 0.3312556586281373,
+          "max_radius_m": 0.3365079739239089,
+          "final_radius_m": 0.3312556586281373,
+          "residence_inside_s": 1.2e-07,
+          "minimum_field_T": 0.0028266747941374844,
+          "weak_exposure_s": 0,
+          "nominal_gyrocycles": 0.005796886384902728,
+          "boundary_status": "right_censored",
+          "first_outward_crossing": null,
+          "boundary_events": [],
+          "resolution_valid_fraction": 0.0,
+          "compound_motion_candidate": false,
+          "observed_gyro_candidates": 0,
+          "guiding_center_circulation": "inconclusive"
+        }
+      }
+    }
+  },
+  "attempts": [
+    {
+      "trajectory_id": "001_A_boris_250ps",
+      "pair_id": "001",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 250.0,
+      "status": "complete",
+      "elapsed_s": 0.42022669198922813,
+      "cpu_s": 0.4121838699999998,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 78812
+    },
+    {
+      "trajectory_id": "001_A_boris_125ps",
+      "pair_id": "001",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 125.0,
+      "status": "complete",
+      "elapsed_s": 0.6827105791307986,
+      "cpu_s": 0.675106779,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 135726
+    },
+    {
+      "trajectory_id": "001_A_boris_62.5ps",
+      "pair_id": "001",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 62.5,
+      "status": "complete",
+      "elapsed_s": 1.623151616891846,
+      "cpu_s": 1.5580530869999993,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 248724
+    },
+    {
+      "trajectory_id": "001_B_boris_250ps",
+      "pair_id": "001",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 250.0,
+      "status": "complete",
+      "elapsed_s": 0.7023960421793163,
+      "cpu_s": 0.5484650060000007,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 79070
+    },
+    {
+      "trajectory_id": "001_B_boris_125ps",
+      "pair_id": "001",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 125.0,
+      "status": "complete",
+      "elapsed_s": 1.0592584798578173,
+      "cpu_s": 1.0481686559999996,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 135740
+    },
+    {
+      "trajectory_id": "001_B_boris_62.5ps",
+      "pair_id": "001",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 62.5,
+      "status": "complete",
+      "elapsed_s": 1.7943119471892715,
+      "cpu_s": 1.7863265449999997,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 248114
+    },
+    {
+      "trajectory_id": "001_A_dop_2000ps",
+      "pair_id": "001",
+      "configuration": "A",
+      "method": "dop",
+      "step_ps": 2000.0,
+      "status": "complete",
+      "elapsed_s": 0.48295363411307335,
+      "cpu_s": 0.4758650710000012,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 76408
+    },
+    {
+      "trajectory_id": "001_A_dop_1000ps",
+      "pair_id": "001",
+      "configuration": "A",
+      "method": "dop",
+      "step_ps": 1000.0,
+      "status": "complete",
+      "elapsed_s": 1.0869673991110176,
+      "cpu_s": 1.0794514080000006,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 76816
+    },
+    {
+      "trajectory_id": "001_B_dop_2000ps",
+      "pair_id": "001",
+      "configuration": "B",
+      "method": "dop",
+      "step_ps": 2000.0,
+      "status": "complete",
+      "elapsed_s": 0.4863787752110511,
+      "cpu_s": 0.47986999100000105,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 76666
+    },
+    {
+      "trajectory_id": "001_B_dop_1000ps",
+      "pair_id": "001",
+      "configuration": "B",
+      "method": "dop",
+      "step_ps": 1000.0,
+      "status": "complete",
+      "elapsed_s": 1.0528852848801762,
+      "cpu_s": 1.0448548089999985,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 77071
+    },
+    {
+      "trajectory_id": "004_A_boris_250ps",
+      "pair_id": "004",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 250.0,
+      "status": "complete",
+      "elapsed_s": 0.5795678719878197,
+      "cpu_s": 0.572648118,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 32013
+    },
+    {
+      "trajectory_id": "004_A_boris_125ps",
+      "pair_id": "004",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 125.0,
+      "status": "complete",
+      "elapsed_s": 0.8019140500109643,
+      "cpu_s": 0.7941547080000007,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 41392
+    },
+    {
+      "trajectory_id": "004_A_boris_62.5ps",
+      "pair_id": "004",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 62.5,
+      "status": "complete",
+      "elapsed_s": 1.3831594458315521,
+      "cpu_s": 1.3747417199999994,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 59368
+    },
+    {
+      "trajectory_id": "004_B_boris_250ps",
+      "pair_id": "004",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 250.0,
+      "status": "complete",
+      "elapsed_s": 0.5460312981158495,
+      "cpu_s": 0.538211798999999,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 32164
+    },
+    {
+      "trajectory_id": "004_B_boris_125ps",
+      "pair_id": "004",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 125.0,
+      "status": "complete",
+      "elapsed_s": 1.0055007701739669,
+      "cpu_s": 0.9980773049999989,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 41590
+    },
+    {
+      "trajectory_id": "004_B_boris_62.5ps",
+      "pair_id": "004",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 62.5,
+      "status": "complete",
+      "elapsed_s": 1.482763156061992,
+      "cpu_s": 1.4755701659999971,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 59709
+    },
+    {
+      "trajectory_id": "004_A_dop_2000ps",
+      "pair_id": "004",
+      "configuration": "A",
+      "method": "dop",
+      "step_ps": 2000.0,
+      "status": "complete",
+      "elapsed_s": 0.6715216089505702,
+      "cpu_s": 0.6644019460000017,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 31591
+    },
+    {
+      "trajectory_id": "004_A_dop_1000ps",
+      "pair_id": "004",
+      "configuration": "A",
+      "method": "dop",
+      "step_ps": 1000.0,
+      "status": "complete",
+      "elapsed_s": 1.1763692400418222,
+      "cpu_s": 1.1672363669999974,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 31623
+    },
+    {
+      "trajectory_id": "004_B_dop_2000ps",
+      "pair_id": "004",
+      "configuration": "B",
+      "method": "dop",
+      "step_ps": 2000.0,
+      "status": "complete",
+      "elapsed_s": 0.7097880281507969,
+      "cpu_s": 0.7010995489999985,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 31738
+    },
+    {
+      "trajectory_id": "004_B_dop_1000ps",
+      "pair_id": "004",
+      "configuration": "B",
+      "method": "dop",
+      "step_ps": 1000.0,
+      "status": "complete",
+      "elapsed_s": 1.0158245880156755,
+      "cpu_s": 1.0077006220000015,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 31794
+    },
+    {
+      "trajectory_id": "010_A_boris_250ps",
+      "pair_id": "010",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 250.0,
+      "status": "complete",
+      "elapsed_s": 0.6913503501564264,
+      "cpu_s": 0.6832263850000011,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 80670
+    },
+    {
+      "trajectory_id": "010_A_boris_125ps",
+      "pair_id": "010",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 125.0,
+      "status": "complete",
+      "elapsed_s": 1.0596112560015172,
+      "cpu_s": 1.0520683169999998,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 138196
+    },
+    {
+      "trajectory_id": "010_A_boris_62.5ps",
+      "pair_id": "010",
+      "configuration": "A",
+      "method": "boris",
+      "step_ps": 62.5,
+      "status": "complete",
+      "elapsed_s": 1.5912096300162375,
+      "cpu_s": 1.58233538,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 246704
+    },
+    {
+      "trajectory_id": "010_B_boris_250ps",
+      "pair_id": "010",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 250.0,
+      "status": "complete",
+      "elapsed_s": 0.5344551759772003,
+      "cpu_s": 0.5276328229999976,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 80720
+    },
+    {
+      "trajectory_id": "010_B_boris_125ps",
+      "pair_id": "010",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 125.0,
+      "status": "complete",
+      "elapsed_s": 0.9321235849056393,
+      "cpu_s": 0.9232064489999985,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 138379
+    },
+    {
+      "trajectory_id": "010_B_boris_62.5ps",
+      "pair_id": "010",
+      "configuration": "B",
+      "method": "boris",
+      "step_ps": 62.5,
+      "status": "complete",
+      "elapsed_s": 1.7577365972101688,
+      "cpu_s": 1.7502401790000022,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 248818
+    },
+    {
+      "trajectory_id": "010_A_dop_2000ps",
+      "pair_id": "010",
+      "configuration": "A",
+      "method": "dop",
+      "step_ps": 2000.0,
+      "status": "complete",
+      "elapsed_s": 0.7033645887859166,
+      "cpu_s": 0.6948824970000018,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 77937
+    },
+    {
+      "trajectory_id": "010_A_dop_1000ps",
+      "pair_id": "010",
+      "configuration": "A",
+      "method": "dop",
+      "step_ps": 1000.0,
+      "status": "complete",
+      "elapsed_s": 1.1400798610411584,
+      "cpu_s": 1.1311851829999995,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 78368
+    },
+    {
+      "trajectory_id": "010_B_dop_2000ps",
+      "pair_id": "010",
+      "configuration": "B",
+      "method": "dop",
+      "step_ps": 2000.0,
+      "status": "complete",
+      "elapsed_s": 0.623455157969147,
+      "cpu_s": 0.6150801940000008,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 78017
+    },
+    {
+      "trajectory_id": "010_B_dop_1000ps",
+      "pair_id": "010",
+      "configuration": "B",
+      "method": "dop",
+      "step_ps": 1000.0,
+      "status": "complete",
+      "elapsed_s": 1.1000587991438806,
+      "cpu_s": 1.0910819539999963,
+      "worker_peak_rss_kib": 175068,
+      "trajectory_file_bytes": 78436
+    }
+  ],
+  "warnings": [],
+  "runtime_s": 34.66576780797914,
+  "cpu_s": 34.112598518,
+  "peak_rss_kib": 175068,
+  "storage_bytes": 38981632,
+  "completed_pairs": 3,
+  "validated_pairs": 3
+}

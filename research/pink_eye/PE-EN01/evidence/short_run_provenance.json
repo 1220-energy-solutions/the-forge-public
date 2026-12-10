@@ -1,0 +1,30 @@
+{
+  "mode": "short",
+  "short_only": true,
+  "fingerprints": {
+    "initial_conditions.csv": "e1c6f5ad584daf56abf549535ff2fcf8951b9941a9274cbde71c3e8ea205563e",
+    "pilot_manifest.csv": "f2db70dba041a876937e6c6dd318dbaaa0eb45ef511d78cbf9f906c17304dcb5",
+    "current_vectors.csv": "2b33c09973f5b56ef1e902867bb47398e4d1377e736677b1a103c5795bde98f9",
+    "weak_field_survey.json": "3884024d78a5b378a96ba93b520ed7a131e3a40ef970fc4622ebf193320272ec"
+  },
+  "provenance_sha256": "40888313c56a81d8442c0d6fd4fc43f0461c8ea08c44772f32aa55b9cce1d9a4",
+  "program_sha256": {
+    "physics.py": "5a76fdada7b828705f92bfd3f055153ffe7d53eee37c547907804a0e58c86eb1",
+    "diagnostics.py": "46f44a0027aab5239fa498259d6e19abaf2fee679ed85da5ed2f1f36a84f6b53",
+    "acceptance.py": "4839d0134f6aede5477aa0de3e5da5e6dcb0cac7a0898491fe7341e1b74cf445",
+    "run.py": "5b8d9aaef5ea283b8549dc752e9fedfbfae22f34832fd20fc9e40d1fbcd32675",
+    "test_validation.py": "5d9744271c098cb0145a09ba07a42e93257230afb0500ed543d5e35b7bd327d2",
+    "survey.py": "04cdf1887ad5e9bc4a2c1a915cb17f378110c463bd66ea6abdfc82817a4a5c11",
+    "prepare.py": "0cb12f4271ea14f191de9b51b6dd0c4a3488461d0055c7ae64e3db64ab76a7ba",
+    "storage.py": "5169a19174eae33c1cb130f96df5ce4b09d171dc24b30640b15b6bd0f827a604",
+    "integrators.py": "33ce8994fa80fa77e2788ab7920636b9173c34e903b96bcdca5f5f95c3873352",
+    "benchmark_diagnostics.py": "41e511a6cc26a84d619ec26b1be3e5cf2a19ecf3260089df71403c58ac3aeec2",
+    "visualize.py": "a777151f8db4f2b528971803c9f925d5113c18ef923ab265584ef052c8d2ce73"
+  },
+  "budget_sha256": "44dc6794dd675af0de5db322ec6c04c22069b8f3ed3ad6f18f49785f58f3fbb5",
+  "cpu_affinity": [
+    0
+  ],
+  "address_space_limit_bytes": 1073741824,
+  "original_run_manifest_sha256": "559021e5e620b2946e9df1af5bbfa32463ea8e2aa36aaa74463e68c734e00ac2"
+}

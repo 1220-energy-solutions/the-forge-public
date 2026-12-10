@@ -1,0 +1,712 @@
+{
+  "A": {
+    "radial": {
+      "min_radius_m": 0.2172361099887283,
+      "max_radius_m": 0.3569878428733518,
+      "final_radius_m": 0.3569878428733518,
+      "final_radial_velocity_mps": 43032.490635965805,
+      "radial_turns": [
+        {
+          "index": 107606,
+          "kind": "outer",
+          "time_s": 6.725370741506545e-06,
+          "bracket_s": [
+            6.725312500000001e-06,
+            6.725375000000001e-06
+          ],
+          "position_m": [
+            0.25954585161929783,
+            0.21155681425731698,
+            -0.12308405878068
+          ],
+          "radius_m": 0.3567492400516326
+        },
+        {
+          "index": 218716,
+          "kind": "inner",
+          "time_s": 1.3669723743497022e-05,
+          "bracket_s": [
+            1.3669687500000001e-05,
+            1.366975e-05
+          ],
+          "position_m": [
+            -0.0043974758010443225,
+            0.21710896723004106,
+            0.005990495634812777
+          ],
+          "radius_m": 0.21723610998880116
+        }
+      ],
+      "boundary_events": [],
+      "first_outward_crossing": null,
+      "boundary_status": "right_censored",
+      "residence_inside_s": 1.999999999999997e-05,
+      "boundary_path": "Boris drift segments"
+    },
+    "reference": {
+      "case": "baseline",
+      "source": "historical/current_scaling_002/runs/production_20261205T075527Z_8fc64828/750A_62.5ps_trajectory.csv",
+      "rows": 320001,
+      "dt_ps": 62.5,
+      "duration_s": 2e-05,
+      "node_min_radius_m": 0.21723610999182946,
+      "node_max_radius_m": 0.3569878428733518,
+      "min_radius_m": 0.2172361099887283,
+      "max_radius_m": 0.3569878428733518,
+      "final_radius_m": 0.3569878428733518,
+      "final_position_m": [
+        -0.2306880029649375,
+        0.21877360369113932,
+        0.16236217409055037
+      ],
+      "final_velocity_mps": [
+        -31546.44897907434,
+        20061.738107412028,
+        22762.136369618234
+      ],
+      "radial_turns": [
+        {
+          "time_s": 6.725370741506545e-06,
+          "bracket_s": [
+            6.725312500000001e-06,
+            6.725375000000001e-06
+          ],
+          "kind": "outer",
+          "position_m": [
+            0.25954585161929783,
+            0.21155681425731698,
+            -0.12308405878068
+          ],
+          "radius_m": 0.3567492400516326
+        },
+        {
+          "time_s": 1.3669723743497022e-05,
+          "bracket_s": [
+            1.3669687500000001e-05,
+            1.366975e-05
+          ],
+          "kind": "inner",
+          "position_m": [
+            -0.0043974758010443225,
+            0.21710896723004106,
+            0.005990495634812777
+          ],
+          "radius_m": 0.21723610998880116
+        }
+      ],
+      "first_outward_crossing": null,
+      "parallel_reversals": [
+        {
+          "step": 51757,
+          "time_s": 3.2347894968447586e-06,
+          "position_m": [
+            0.2955565652860714,
+            0.13886059473308954,
+            -0.006397383819163857
+          ],
+          "direction": "positive_to_negative",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": false
+            },
+            "event_local_gyroperiod_s": 1.1540059871978772e-05,
+            "available_gyrocycles_each_side": [
+              0.16525171165431676,
+              0.7755031987489451
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.10724086701164737,
+              0.17133746934830765
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 95067,
+          "time_s": 5.941649920730641e-06,
+          "position_m": [
+            0.2785400761963085,
+            0.18921088714041273,
+            -0.10624537805617093
+          ],
+          "direction": "negative_to_positive",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": false
+            },
+            "event_local_gyroperiod_s": 9.34050415672508e-06,
+            "available_gyrocycles_each_side": [
+              0.4674307541748212,
+              0.47332415622844065
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.18465964978871807,
+              0.21746846441858297
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 181808,
+          "time_s": 1.1362987255095125e-05,
+          "position_m": [
+            0.08174676615757887,
+            0.22027008267908568,
+            -0.04656999059208865
+          ],
+          "direction": "positive_to_negative",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": true
+            },
+            "event_local_gyroperiod_s": 0.00037032180847964847,
+            "available_gyrocycles_each_side": [
+              0.783136066914896,
+              0.15761884348836586
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.010483004627883541,
+              0.002719186521282002
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 214185,
+          "time_s": 1.3386527681579181e-05,
+          "position_m": [
+            0.006108594640095515,
+            0.21750538366321798,
+            -0.0005753014955340299
+          ],
+          "direction": "negative_to_positive",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": true
+            },
+            "event_local_gyroperiod_s": 0.0005167225479731529,
+            "available_gyrocycles_each_side": [
+              0.7867560446472198,
+              0.15399886575604205
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.002734459251118815,
+              0.0025747742341074575
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 244645,
+          "time_s": 1.529025990298009e-05,
+          "position_m": [
+            -0.06417747503213726,
+            0.2150349774494992,
+            0.04410925483328943
+          ],
+          "direction": "positive_to_negative",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": true
+            },
+            "event_local_gyroperiod_s": 0.0010820119854169502,
+            "available_gyrocycles_each_side": [
+              0.7896149046180322,
+              0.15114000578522968
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.002205806468070892,
+              0.005766458247671413
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 278171,
+          "time_s": 1.738563052036797e-05,
+          "position_m": [
+            -0.14066454722393854,
+            0.21084390175114615,
+            0.09452012642614788
+          ],
+          "direction": "negative_to_positive",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": true
+            },
+            "event_local_gyroperiod_s": 0.00014780315459607637,
+            "available_gyrocycles_each_side": [
+              0.798852759926716,
+              0.14190215047654586
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.008321078881257882,
+              0.03347169958475993
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        }
+      ],
+      "parallel_reversal_classifications": {
+        "insufficient_physical_gyrocycle_coverage": 6
+      },
+      "legacy_mirror_classifications": {
+        "insufficient_gyro_window": 6
+      },
+      "mirror_candidates": [],
+      "mu_min_max_J_per_T": [
+        1.7676103413158837e-17,
+        2.9465587893564595e-14
+      ],
+      "mu_relative_range": 7.275174175227109,
+      "peak_formal_larmor_m": 8.60151118585027,
+      "B_min_max_T": [
+        5.1273980531690634e-05,
+        0.010891574722216451
+      ],
+      "max_omega_dt": 6.520536066952952e-05,
+      "max_relative_step_field_change": 0.00022547641896562907,
+      "max_step_to_filament_distance_ratio": 0.00012560395808973657,
+      "max_relative_energy_drift": 7.793765632868599e-14,
+      "max_step_field_direction_change_rad": 0.00022150282524491984,
+      "max_direction_rate_over_omega": 717.9668236926079,
+      "max_log_B_rate_over_omega": 346.47746675454755,
+      "minimum_drift_filament_bound_m": 0.02177950446272162,
+      "minimum_sampled_filament_m": 0.02178018836071306,
+      "max_abs_speed_error_mps": 1.7025740817189217e-09,
+      "accumulated_gyrocycles": 0.9407549104032619,
+      "native_component_reconstruction_max_abs": [
+        0.0,
+        1.4551915228366852e-11,
+        0.0
+      ],
+      "event_file_replay": {
+        "max_turn_time_difference_s": 0.0,
+        "archived_parallel_events": 6,
+        "preserved_archived_resolution_rejections": []
+      },
+      "comparison_grid": "historical/radial_turning_004_recovery/runs/replay_20261207T160351Z_eb6b6ff4/grids/baseline_250ps_comparison.npy",
+      "near_null_rows": 0,
+      "rows_with_filament_clearance_warning": 0,
+      "elapsed_s": 6.334952542907558
+    },
+    "comparison": {
+      "passed": true,
+      "radius_absolute_errors_m": {
+        "min_radius_m": 0.0,
+        "max_radius_m": 0.0,
+        "final_radius_m": 0.0
+      },
+      "turning_time_absolute_errors_s": [
+        0.0,
+        0.0
+      ],
+      "turn_sequence_and_positions_agree": true,
+      "crossing_agrees": true
+    },
+    "archived_max_relative_energy_drift": 7.793765632868599e-14,
+    "archive_source_sha256": "1bb2f38b1c2ad432367c062a4c291965ca932929dec0678b2f8cddc119e878c7",
+    "field_evaluator": {
+      "passed": true,
+      "probe_count": 141,
+      "max_scalar_batch_T": 3.2915670860691785e-17,
+      "max_scalar_independent_collection_T": 3.218684113748109e-17,
+      "max_scalar_archived_vectors_T": 0.0
+    }
+  },
+  "B": {
+    "radial": {
+      "min_radius_m": 0.1701560097999317,
+      "max_radius_m": 0.3547596175386146,
+      "final_radius_m": 0.30450717960733836,
+      "final_radial_velocity_mps": 35469.76636897099,
+      "radial_turns": [
+        {
+          "index": 106651,
+          "kind": "outer",
+          "time_s": 6.6656309837341e-06,
+          "bracket_s": [
+            6.665625e-06,
+            6.6656875e-06
+          ],
+          "position_m": [
+            0.2606339091528672,
+            0.2071246912142981,
+            -0.12257126056983676
+          ],
+          "radius_m": 0.354759617527985
+        },
+        {
+          "index": 230756,
+          "kind": "inner",
+          "time_s": 1.4422195895589314e-05,
+          "bracket_s": [
+            1.4422187500000001e-05,
+            1.442225e-05
+          ],
+          "position_m": [
+            -0.04736213213109973,
+            0.16152516989541751,
+            -0.024890070336574782
+          ],
+          "radius_m": 0.17015600980014453
+        }
+      ],
+      "boundary_events": [],
+      "first_outward_crossing": null,
+      "boundary_status": "right_censored",
+      "residence_inside_s": 1.999999999999997e-05,
+      "boundary_path": "Boris drift segments"
+    },
+    "reference": {
+      "case": "C_upstream",
+      "source": "historical/radial_turning_004_recovery/runs/campaign_20261207T161937Z_1e4b6983/C_upstream/C_upstream__boris_62.5ps/C_upstream__boris_62.5ps_trajectory.csv",
+      "rows": 320001,
+      "dt_ps": 62.5,
+      "duration_s": 2e-05,
+      "node_min_radius_m": 0.17015600980038717,
+      "node_max_radius_m": 0.3547596175320632,
+      "min_radius_m": 0.1701560097999317,
+      "max_radius_m": 0.3547596175386146,
+      "final_radius_m": 0.30450717960733836,
+      "final_position_m": [
+        -0.28135241040361647,
+        0.11405486802012473,
+        0.023599378665607587
+      ],
+      "final_velocity_mps": [
+        -42448.53735519134,
+        -10456.168187705649,
+        2134.6789978818983
+      ],
+      "radial_turns": [
+        {
+          "time_s": 6.6656309837341e-06,
+          "bracket_s": [
+            6.665625e-06,
+            6.6656875e-06
+          ],
+          "kind": "outer",
+          "position_m": [
+            0.2606339091528672,
+            0.2071246912142981,
+            -0.12257126056983676
+          ],
+          "radius_m": 0.354759617527985
+        },
+        {
+          "time_s": 1.4422195895589314e-05,
+          "bracket_s": [
+            1.4422187500000001e-05,
+            1.442225e-05
+          ],
+          "kind": "inner",
+          "position_m": [
+            -0.04736213213109973,
+            0.16152516989541751,
+            -0.024890070336574782
+          ],
+          "radius_m": 0.17015600980014453
+        }
+      ],
+      "first_outward_crossing": null,
+      "parallel_reversals": [
+        {
+          "step": 51838,
+          "time_s": 3.239825094221407e-06,
+          "position_m": [
+            0.2958228813040061,
+            0.13907796619768573,
+            -0.00616980326140965
+          ],
+          "direction": "positive_to_negative",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": false
+            },
+            "event_local_gyroperiod_s": 1.1364614903131991e-05,
+            "available_gyrocycles_each_side": [
+              0.16809547621656085,
+              0.7035081627909665
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.10855933885139878,
+              0.17611584785668633
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 94541,
+          "time_s": 5.908794178744414e-06,
+          "position_m": [
+            0.2792383734485952,
+            0.1865554992895785,
+            -0.10522307056816081
+          ],
+          "direction": "negative_to_positive",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": false
+            },
+            "event_local_gyroperiod_s": 9.294247723373926e-06,
+            "available_gyrocycles_each_side": [
+              0.4740155943156896,
+              0.3975880446918377
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.19021479859885038,
+              0.21566659142954003
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 267327,
+          "time_s": 1.6707884159032417e-05,
+          "position_m": [
+            -0.14165723885126932,
+            0.14043493003569024,
+            0.0009034353194621892
+          ],
+          "direction": "positive_to_negative",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": true
+            },
+            "event_local_gyroperiod_s": 0.0001427226368974841,
+            "available_gyrocycles_each_side": [
+              0.8205037272700288,
+              0.051099911737498505
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.010475853320846107,
+              0.009620593444601089
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        },
+        {
+          "step": 276171,
+          "time_s": 1.7260653441486966e-05,
+          "position_m": [
+            -0.16489511361573292,
+            0.13590100420440335,
+            0.005882107300557057
+          ],
+          "direction": "negative_to_positive",
+          "diagnostics": {
+            "legacy": {
+              "classification": "insufficient_gyro_window"
+            },
+            "legacy_window_limits": {
+              "event_period_exceeds_step_budget": true,
+              "event_period_exceeds_pre_event_time": true,
+              "event_period_exceeds_post_event_time": true
+            },
+            "event_local_gyroperiod_s": 0.00015336538240979806,
+            "available_gyrocycles_each_side": [
+              0.8242728912479109,
+              0.04733074775961643
+            ],
+            "legacy_step_budget_gyrocycles_each_side": [
+              0.010740823142008749,
+              0.010696552664591685
+            ],
+            "physical_coverage_each_side_sufficient": [
+              false,
+              false
+            ],
+            "step_budget_limited_each_side": [
+              false,
+              false
+            ],
+            "classification": "insufficient_physical_gyrocycle_coverage"
+          }
+        }
+      ],
+      "parallel_reversal_classifications": {
+        "insufficient_physical_gyrocycle_coverage": 4
+      },
+      "legacy_mirror_classifications": {
+        "insufficient_gyro_window": 4
+      },
+      "mirror_candidates": [],
+      "mu_min_max_J_per_T": [
+        1.5603117319615543e-17,
+        5.058444024714856e-15
+      ],
+      "mu_relative_range": 2.693093212900876,
+      "peak_formal_larmor_m": 1.4754599305276748,
+      "B_min_max_T": [
+        0.00025402203797357276,
+        0.010534425774330813
+      ],
+      "max_omega_dt": 6.306719188767872e-05,
+      "max_relative_step_field_change": 0.00011187257976905736,
+      "max_step_to_filament_distance_ratio": 0.0001159727787505929,
+      "max_relative_energy_drift": 4.318767565791859e-14,
+      "max_step_field_direction_change_rad": 9.493888276664501e-05,
+      "max_direction_rate_over_omega": 50.69955014571995,
+      "max_log_B_rate_over_omega": 28.839764063064866,
+      "minimum_drift_filament_bound_m": 0.023588224712921536,
+      "minimum_sampled_filament_m": 0.023588908610912975,
+      "max_abs_speed_error_mps": 9.458744898438454e-10,
+      "accumulated_gyrocycles": 0.8716036390075274,
+      "native_component_reconstruction_max_abs": [
+        0.0,
+        1.4551915228366852e-11,
+        0.0
+      ],
+      "event_file_replay": {
+        "max_turn_time_difference_s": 0.0,
+        "archived_parallel_events": 4,
+        "preserved_archived_resolution_rejections": []
+      },
+      "comparison_grid": "historical/radial_turning_004_recovery/runs/campaign_20261207T161937Z_1e4b6983/C_upstream/C_upstream__boris_62.5ps/grids/baseline_250ps_comparison.npy",
+      "near_null_rows": 0,
+      "rows_with_filament_clearance_warning": 0,
+      "elapsed_s": 7.354583423933946
+    },
+    "comparison": {
+      "passed": true,
+      "radius_absolute_errors_m": {
+        "min_radius_m": 0.0,
+        "max_radius_m": 0.0,
+        "final_radius_m": 0.0
+      },
+      "turning_time_absolute_errors_s": [
+        0.0,
+        0.0
+      ],
+      "turn_sequence_and_positions_agree": true,
+      "crossing_agrees": true
+    },
+    "archived_max_relative_energy_drift": 4.318767565791859e-14,
+    "archive_source_sha256": "0f8ffc022005fce96dc4811c6886ba424a6e472e67b22b43512e0bedb8a1dd85",
+    "field_evaluator": {
+      "passed": true,
+      "probe_count": 141,
+      "max_scalar_batch_T": 4.195737211117287e-17,
+      "max_scalar_independent_collection_T": 3.832493895852386e-17,
+      "max_scalar_archived_vectors_T": 0.0
+    }
+  }
+}

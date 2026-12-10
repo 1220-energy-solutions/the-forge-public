@@ -1,0 +1,15 @@
+{
+  "authorized_total_bytes": 5368709120,
+  "shutdown_reserve_bytes": 134217728,
+  "max_attempt_write_bytes": 117440512,
+  "maximum_worker_address_space_bytes": 1073741824,
+  "initial_workers": 1,
+  "native_or_diagnostic_steps_per_attempt_ceiling": 640000,
+  "short_validation_new_horizon_s": 1.2e-7,
+  "short_validation_cases": ["001", "004", "010"],
+  "short_validation_attempt_ceiling": 30,
+  "short_validation_wall_budget_s": 360,
+  "pilot_attempt_ceiling": 140,
+  "ensemble_attempt_ceiling": 1400,
+  "production_wall_budget_s": {"pilot": 43200, "ensemble": 432000}
+}

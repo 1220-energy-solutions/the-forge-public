@@ -1,0 +1,925 @@
+{
+  "sphere_radius_m": 0.48,
+  "grid_spacing_m": 0.04,
+  "filament_grid_exclusion_m": 0.004,
+  "refinement_half_width_m": 0.035,
+  "grid_shape": [
+    25,
+    25,
+    25
+  ],
+  "scope": "Partial coverage. No topological degree test or exhaustive catalog.",
+  "configurations": {
+    "A": {
+      "grid_in_sphere": 7153,
+      "safe_grid_points": 7129,
+      "grid_minimum_T": 4.836560095356864e-19,
+      "grid_minimum_position_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "refinements": [
+        {
+          "seed_position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "residual_T": 3.8822113836503498e-19,
+          "evaluations": 1,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "residual_T": 3.8822113836503498e-19,
+            "batch_residual_T": 4.340192731499609e-19,
+            "singular_values_T_per_m": [
+              2.0160517451643009e-13,
+              5.403691888173921e-14,
+              1.2213116099612191e-14
+            ],
+            "determinant": -1.330511824254862e-40,
+            "classification": "degenerate_low_field_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.0,
+            -0.03999999999999998,
+            0.040000000000000036
+          ],
+          "position_m": [
+            6.673040329180578e-06,
+            -0.019833326119348058,
+            0.01980201226510874
+          ],
+          "residual_T": 1.95685122437259e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.0,
+            0.040000000000000036,
+            0.040000000000000036
+          ],
+          "position_m": [
+            -3.031146792355526e-06,
+            0.019833321372383448,
+            0.019802191578216305
+          ],
+          "residual_T": 1.9569117652418936e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.040000000000000036,
+            -0.03999999999999998,
+            0.0
+          ],
+          "position_m": [
+            0.019833374785003237,
+            -0.019801858496861592,
+            8.826892104195818e-07
+          ],
+          "residual_T": 1.9568066144947476e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            -0.03999999999999998,
+            0.040000000000000036,
+            0.0
+          ],
+          "position_m": [
+            -0.01983330743048556,
+            0.019801826183557473,
+            -2.8020638605419556e-08
+          ],
+          "residual_T": 1.9567852800249435e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.040000000000000036,
+            0.040000000000000036,
+            0.0
+          ],
+          "position_m": [
+            0.01983360121157177,
+            0.01980180872004936,
+            8.635416587130544e-07
+          ],
+          "residual_T": 1.956824420785371e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            -0.03999999999999998,
+            -0.03999999999999998,
+            0.0
+          ],
+          "position_m": [
+            -0.019832237907609216,
+            -0.01980238623162313,
+            6.005376609870146e-07
+          ],
+          "residual_T": 1.956811790750629e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.0,
+            0.040000000000000036,
+            -0.03999999999999998
+          ],
+          "position_m": [
+            9.558874727187136e-06,
+            0.019833376013523203,
+            -0.019802008560091344
+          ],
+          "residual_T": 1.956857330468457e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.0,
+            -0.03999999999999998,
+            -0.03999999999999998
+          ],
+          "position_m": [
+            8.658743343992633e-06,
+            -0.019833314525017357,
+            -0.01980224218736394
+          ],
+          "residual_T": 1.956927536610908e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.040000000000000036,
+            0.0,
+            0.040000000000000036
+          ],
+          "position_m": [
+            0.019801185463944493,
+            -3.509374220354822e-07,
+            0.019832890739440338
+          ],
+          "residual_T": 1.9565032034284223e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.040000000000000036,
+            0.0,
+            -0.03999999999999998
+          ],
+          "position_m": [
+            0.019801592692165734,
+            -1.3430503080964729e-06,
+            -0.019833188933840173
+          ],
+          "residual_T": 1.956687590252033e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            -0.03999999999999998,
+            0.0,
+            -0.03999999999999998
+          ],
+          "position_m": [
+            -0.01980320093738998,
+            -1.9723589289146584e-06,
+            -0.01983460114724245
+          ],
+          "residual_T": 1.9574519486033385e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            -0.03999999999999998,
+            0.0,
+            0.040000000000000036
+          ],
+          "position_m": [
+            -0.019802324960524215,
+            -2.940142776624721e-06,
+            0.019833275881840088
+          ],
+          "residual_T": 1.95695019912702e-09,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.08000000000000007,
+            0.0,
+            0.0
+          ],
+          "position_m": [
+            0.04515329727672795,
+            -4.827685934410314e-07,
+            3.6945461325907765e-07
+          ],
+          "residual_T": 8.447487076524638e-09,
+          "evaluations": 7,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.0,
+            0.0,
+            -0.07999999999999996
+          ],
+          "position_m": [
+            3.2531863756692903e-07,
+            -4.3067722369669705e-08,
+            -0.04515323399235587
+          ],
+          "residual_T": 8.447427363503197e-09,
+          "evaluations": 7,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.0,
+            -0.07999999999999996,
+            0.0
+          ],
+          "position_m": [
+            3.082734160027667e-07,
+            -0.04515322139427912,
+            -1.0706423442108439e-08
+          ],
+          "residual_T": 8.447415484586352e-09,
+          "evaluations": 7,
+          "solver_success": true,
+          "root_candidate": null
+        }
+      ],
+      "root_candidates": [
+        {
+          "position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "residual_T": 3.8822113836503498e-19,
+          "batch_residual_T": 4.340192731499609e-19,
+          "singular_values_T_per_m": [
+            2.0160517451643009e-13,
+            5.403691888173921e-14,
+            1.2213116099612191e-14
+          ],
+          "determinant": -1.330511824254862e-40,
+          "classification": "degenerate_low_field_root_candidate"
+        }
+      ]
+    },
+    "B": {
+      "grid_in_sphere": 7153,
+      "safe_grid_points": 7129,
+      "grid_minimum_T": 7.974228319811525e-05,
+      "grid_minimum_position_m": [
+        0.24,
+        -0.03999999999999998,
+        0.040000000000000036
+      ],
+      "refinements": [
+        {
+          "seed_position_m": [
+            0.24,
+            -0.03999999999999998,
+            0.040000000000000036
+          ],
+          "position_m": [
+            0.2278926775104454,
+            -0.034624309847558904,
+            0.027635061261839063
+          ],
+          "residual_T": 1.902923854450639e-18,
+          "evaluations": 8,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.2278926775104454,
+              -0.034624309847558904,
+              0.027635061261839063
+            ],
+            "residual_T": 1.902923854450639e-18,
+            "batch_residual_T": 5.2465972875601295e-18,
+            "singular_values_T_per_m": [
+              0.009739728195507454,
+              0.008073484069953566,
+              0.0016662441890593434
+            ],
+            "determinant": 1.310226798101616e-07,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.20000000000000007,
+            0.12,
+            0.040000000000000036
+          ],
+          "position_m": [
+            0.1978917004496385,
+            0.10994792788170825,
+            0.03424357499616764
+          ],
+          "residual_T": 1.6952585638711706e-14,
+          "evaluations": 6,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.1978917004496385,
+              0.10994792788170825,
+              0.03424357499616764
+            ],
+            "residual_T": 1.6952585638711706e-14,
+            "batch_residual_T": 1.695307911901636e-14,
+            "singular_values_T_per_m": [
+              0.008913498826683934,
+              0.006732690103816574,
+              0.0021808084933403215
+            ],
+            "determinant": 1.308742984040628e-07,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.20000000000000007,
+            0.040000000000000036,
+            -0.07999999999999996
+          ],
+          "position_m": [
+            0.2262670150265919,
+            0.04682936256872403,
+            -0.07081610399935133
+          ],
+          "residual_T": 2.09473301287834e-18,
+          "evaluations": 8,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.2262670150265919,
+              0.04682936256872403,
+              -0.07081610399935133
+            ],
+            "residual_T": 2.09473301287834e-18,
+            "batch_residual_T": 1.2309845631758219e-18,
+            "singular_values_T_per_m": [
+              0.010657012318776637,
+              0.006841675631196995,
+              0.003815336871131514
+            ],
+            "determinant": 2.7818316084445786e-07,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            -0.19999999999999996,
+            0.08000000000000007,
+            0.16000000000000003
+          ],
+          "position_m": [
+            -0.2033190976370374,
+            0.07839114992206557,
+            0.16329065104856794
+          ],
+          "residual_T": 3.689234725242216e-18,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              -0.2033190976370374,
+              0.07839114992206557,
+              0.16329065104856794
+            ],
+            "residual_T": 3.689234725242216e-18,
+            "batch_residual_T": 1.7452080492051066e-18,
+            "singular_values_T_per_m": [
+              0.029624132460441457,
+              0.01874051360685418,
+              0.010883618951860395
+            ],
+            "determinant": 6.042274596010589e-06,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.20000000000000007,
+            0.08000000000000007,
+            -0.12
+          ],
+          "position_m": [
+            0.19134526408829605,
+            0.07484749922545988,
+            -0.11442090458607312
+          ],
+          "residual_T": 4.989512073513344e-05,
+          "evaluations": 41,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            -0.24,
+            0.040000000000000036,
+            -0.12
+          ],
+          "position_m": [
+            -0.2365149925690291,
+            0.045242018290778244,
+            -0.12208829875696228
+          ],
+          "residual_T": 2.932242780703247e-18,
+          "evaluations": 6,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              -0.2365149925690291,
+              0.045242018290778244,
+              -0.12208829875696228
+            ],
+            "residual_T": 2.932242780703247e-18,
+            "batch_residual_T": 3.6782696078052985e-18,
+            "singular_values_T_per_m": [
+              0.025995975718281886,
+              0.01763561874863784,
+              0.008360357167576875
+            ],
+            "determinant": 3.83284852147082e-06,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            -0.07999999999999996,
+            0.20000000000000007,
+            0.12
+          ],
+          "position_m": [
+            -0.08506001826476274,
+            0.20190109196873068,
+            0.09813340692293061
+          ],
+          "residual_T": 1.2860607935699457e-15,
+          "evaluations": 7,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              -0.08506001826476274,
+              0.20190109196873068,
+              0.09813340692293061
+            ],
+            "residual_T": 1.2860607935699457e-15,
+            "batch_residual_T": 1.2851678444415925e-15,
+            "singular_values_T_per_m": [
+              0.011217926898588722,
+              0.008380276631919004,
+              0.002837650165154223
+            ],
+            "determinant": -2.6676559263598304e-07,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.08000000000000007,
+            0.24,
+            0.040000000000000036
+          ],
+          "position_m": [
+            0.08641494060796374,
+            0.23446285064301403,
+            0.036971455728105285
+          ],
+          "residual_T": 3.951757822643306e-18,
+          "evaluations": 6,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.08641494060796374,
+              0.23446285064301403,
+              0.036971455728105285
+            ],
+            "residual_T": 3.951757822643306e-18,
+            "batch_residual_T": 1.8964474208127234e-18,
+            "singular_values_T_per_m": [
+              0.014815350634725267,
+              0.007656768341953637,
+              0.007158582581236409
+            ],
+            "determinant": 8.12053198503321e-07,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            -0.07999999999999996,
+            0.16000000000000003,
+            0.20000000000000007
+          ],
+          "position_m": [
+            -0.08486056429037571,
+            0.15872210568846376,
+            0.2021613200962728
+          ],
+          "residual_T": 2.214396586426229e-18,
+          "evaluations": 5,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              -0.08486056429037571,
+              0.15872210568846376,
+              0.2021613200962728
+            ],
+            "residual_T": 2.214396586426229e-18,
+            "batch_residual_T": 7.762558479053116e-18,
+            "singular_values_T_per_m": [
+              0.02861052579517901,
+              0.016594342604498043,
+              0.012016183430755143
+            ],
+            "determinant": 5.704957859500137e-06,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            -0.24,
+            0.08000000000000007,
+            0.08000000000000007
+          ],
+          "position_m": [
+            -0.23485669886780178,
+            0.08020576621665963,
+            0.07909554289175008
+          ],
+          "residual_T": 0.00010066318359266654,
+          "evaluations": 29,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.20000000000000007,
+            0.0,
+            -0.03999999999999998
+          ],
+          "position_m": [
+            0.23225873274555997,
+            -0.03133168311487955,
+            -0.04624087408163491
+          ],
+          "residual_T": 2.6943723344133663e-16,
+          "evaluations": 11,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.23225873274555997,
+              -0.03133168311487955,
+              -0.04624087408163491
+            ],
+            "residual_T": 2.6943723344133663e-16,
+            "batch_residual_T": 2.6917420726321425e-16,
+            "singular_values_T_per_m": [
+              0.009369714386027697,
+              0.008332541474557366,
+              0.001037172767620869
+            ],
+            "determinant": -8.097574305288162e-08,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.24,
+            -0.03999999999999998,
+            -0.03999999999999998
+          ],
+          "position_m": [
+            0.23225873274559386,
+            -0.031331683114913945,
+            -0.04624087408169888
+          ],
+          "residual_T": 2.199602235698442e-16,
+          "evaluations": 7,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.23225873274559386,
+              -0.031331683114913945,
+              -0.04624087408169888
+            ],
+            "residual_T": 2.199602235698442e-16,
+            "batch_residual_T": 2.208391611365186e-16,
+            "singular_values_T_per_m": [
+              0.00936971438606381,
+              0.008332541474508086,
+              0.0010371727675614654
+            ],
+            "determinant": -8.097574304807701e-08,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            0.20000000000000007,
+            -0.03999999999999998,
+            0.0
+          ],
+          "position_m": [
+            0.22789267751044584,
+            -0.03462430984755874,
+            0.027635061261839865
+          ],
+          "residual_T": 2.2163404145486005e-18,
+          "evaluations": 9,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.22789267751044584,
+              -0.03462430984755874,
+              0.027635061261839865
+            ],
+            "residual_T": 2.2163404145486005e-18,
+            "batch_residual_T": 3.253268883821022e-18,
+            "singular_values_T_per_m": [
+              0.00973972819553985,
+              0.008073484069910621,
+              0.0016662441891672109
+            ],
+            "determinant": 1.3102267981838208e-07,
+            "classification": "isolated_root_candidate"
+          }
+        },
+        {
+          "seed_position_m": [
+            -0.12,
+            0.08000000000000007,
+            0.20000000000000007
+          ],
+          "position_m": [
+            -0.1137611646251807,
+            0.0738920224081206,
+            0.1986702826317984
+          ],
+          "residual_T": 9.989146409342693e-05,
+          "evaluations": 27,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.12,
+            -0.19999999999999996,
+            0.040000000000000036
+          ],
+          "position_m": [
+            0.15232302728199806,
+            -0.18357746000385025,
+            0.005000000000000033
+          ],
+          "residual_T": 1.0042275629900742e-05,
+          "evaluations": 12,
+          "solver_success": true,
+          "root_candidate": null
+        },
+        {
+          "seed_position_m": [
+            0.12,
+            0.16000000000000003,
+            -0.07999999999999996
+          ],
+          "position_m": [
+            0.11046609833909345,
+            0.17923870804527572,
+            -0.1050909092870022
+          ],
+          "residual_T": 1.6233780704049754e-18,
+          "evaluations": 9,
+          "solver_success": true,
+          "root_candidate": {
+            "position_m": [
+              0.11046609833909345,
+              0.17923870804527572,
+              -0.1050909092870022
+            ],
+            "residual_T": 1.6233780704049754e-18,
+            "batch_residual_T": 2.346017201038526e-18,
+            "singular_values_T_per_m": [
+              0.010223730555943954,
+              0.008393333550616847,
+              0.0018303972103344255
+            ],
+            "determinant": 1.5706854574621618e-07,
+            "classification": "isolated_root_candidate"
+          }
+        }
+      ],
+      "root_candidates": [
+        {
+          "position_m": [
+            0.2278926775104454,
+            -0.034624309847558904,
+            0.027635061261839063
+          ],
+          "residual_T": 1.902923854450639e-18,
+          "batch_residual_T": 5.2465972875601295e-18,
+          "singular_values_T_per_m": [
+            0.009739728195507454,
+            0.008073484069953566,
+            0.0016662441890593434
+          ],
+          "determinant": 1.310226798101616e-07,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            0.1978917004496385,
+            0.10994792788170825,
+            0.03424357499616764
+          ],
+          "residual_T": 1.6952585638711706e-14,
+          "batch_residual_T": 1.695307911901636e-14,
+          "singular_values_T_per_m": [
+            0.008913498826683934,
+            0.006732690103816574,
+            0.0021808084933403215
+          ],
+          "determinant": 1.308742984040628e-07,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            0.2262670150265919,
+            0.04682936256872403,
+            -0.07081610399935133
+          ],
+          "residual_T": 2.09473301287834e-18,
+          "batch_residual_T": 1.2309845631758219e-18,
+          "singular_values_T_per_m": [
+            0.010657012318776637,
+            0.006841675631196995,
+            0.003815336871131514
+          ],
+          "determinant": 2.7818316084445786e-07,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            -0.2033190976370374,
+            0.07839114992206557,
+            0.16329065104856794
+          ],
+          "residual_T": 3.689234725242216e-18,
+          "batch_residual_T": 1.7452080492051066e-18,
+          "singular_values_T_per_m": [
+            0.029624132460441457,
+            0.01874051360685418,
+            0.010883618951860395
+          ],
+          "determinant": 6.042274596010589e-06,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            -0.2365149925690291,
+            0.045242018290778244,
+            -0.12208829875696228
+          ],
+          "residual_T": 2.932242780703247e-18,
+          "batch_residual_T": 3.6782696078052985e-18,
+          "singular_values_T_per_m": [
+            0.025995975718281886,
+            0.01763561874863784,
+            0.008360357167576875
+          ],
+          "determinant": 3.83284852147082e-06,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            -0.08506001826476274,
+            0.20190109196873068,
+            0.09813340692293061
+          ],
+          "residual_T": 1.2860607935699457e-15,
+          "batch_residual_T": 1.2851678444415925e-15,
+          "singular_values_T_per_m": [
+            0.011217926898588722,
+            0.008380276631919004,
+            0.002837650165154223
+          ],
+          "determinant": -2.6676559263598304e-07,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            0.08641494060796374,
+            0.23446285064301403,
+            0.036971455728105285
+          ],
+          "residual_T": 3.951757822643306e-18,
+          "batch_residual_T": 1.8964474208127234e-18,
+          "singular_values_T_per_m": [
+            0.014815350634725267,
+            0.007656768341953637,
+            0.007158582581236409
+          ],
+          "determinant": 8.12053198503321e-07,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            -0.08486056429037571,
+            0.15872210568846376,
+            0.2021613200962728
+          ],
+          "residual_T": 2.214396586426229e-18,
+          "batch_residual_T": 7.762558479053116e-18,
+          "singular_values_T_per_m": [
+            0.02861052579517901,
+            0.016594342604498043,
+            0.012016183430755143
+          ],
+          "determinant": 5.704957859500137e-06,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            0.23225873274555997,
+            -0.03133168311487955,
+            -0.04624087408163491
+          ],
+          "residual_T": 2.6943723344133663e-16,
+          "batch_residual_T": 2.6917420726321425e-16,
+          "singular_values_T_per_m": [
+            0.009369714386027697,
+            0.008332541474557366,
+            0.001037172767620869
+          ],
+          "determinant": -8.097574305288162e-08,
+          "classification": "isolated_root_candidate"
+        },
+        {
+          "position_m": [
+            0.11046609833909345,
+            0.17923870804527572,
+            -0.1050909092870022
+          ],
+          "residual_T": 1.6233780704049754e-18,
+          "batch_residual_T": 2.346017201038526e-18,
+          "singular_values_T_per_m": [
+            0.010223730555943954,
+            0.008393333550616847,
+            0.0018303972103344255
+          ],
+          "determinant": 1.5706854574621618e-07,
+          "classification": "isolated_root_candidate"
+        }
+      ]
+    }
+  }
+}
